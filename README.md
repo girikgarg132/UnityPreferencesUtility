@@ -307,6 +307,10 @@ For pull requests:
 - Keep all tooling in the Editor assembly. The runtime assembly should only contain what generated code calls.
 - Add or update tests for new types or generator changes.
 
+## AI assistance
+
+This tool was designed and built by Girik Garg. An AI coding assistant (Claude, by Anthropic) was used to assist during development, for example with drafting code, tests, and documentation. Every design decision and change was directed, reviewed, and tested by the author, who maintains the package and is responsible for it.
+
 ## License
 
 MIT © Girik Garg. See [LICENSE](LICENSE).
